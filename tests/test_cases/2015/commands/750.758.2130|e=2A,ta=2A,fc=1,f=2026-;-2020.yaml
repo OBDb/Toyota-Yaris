@@ -1,4 +1,4 @@
-command_id: 750.758.2130|e=2A,ta=2A,fc=1
+command_id: 750.758.2130|e=2A,ta=2A,fc=1,f=2026-;-2020
 test_cases:
 - expected_values:
     YARIS_TP_FL: 2.24138
